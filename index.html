@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SUPADUKA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: orange;
+            margin: 0;
+            padding: 0;
+        }
+        .navbar{
+            background: #222;
+            text-align: end;
+            padding: 15px 0;
+            color: #007bff;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: orange;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+        input, select, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .redirect{
+            color: black;
+        }
+        .note {
+            font-size: 12px;
+            color: orange;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 5px 0;
+            background: #222;
+            color: orange;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>SUPADUKA</h2>
+
+    <form>
+        <label>Business Name</label>
+        <input type="text" placeholder="Enter business name" required>
+
+        <label>Business Email</label>
+        <input type="email" placeholder="Enter business email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="+254..." required>
+
+        <label for="country">Country of Origin</label>
+        <select id="country" required>
+            <option value="">-- Select Country --</option>
+            <option>Kenya</option>
+            <option>Uganda</option>
+            <option>Tanzania</option>
+            <option>Rwanda</option>
+            <option>Nigeria</option>
+            <option>South Africa</option>
+            <option>United States</option>
+            <option>United Kingdom</option>
+            <option>India</option>
+            <option>China</option>
+        </select>
+
+        <label for="business-type">Business Type</label>
+        <select id="business-type" required>
+            <option value="">-- Select Type --</option>
+            <option>Retail</option>
+            <option>Wholesale</option>
+            <option>Online Marketplace</option>
+            <option>Service-Based</option>
+        </select>
+
+        <label>Business Description</label>
+        <textarea rows="3" placeholder="Brief description of your business"></textarea>
+
+        <label>Username</label>
+        <input type="text" placeholder="Enter a username" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password" required>
+
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Confirm password" required>
+
+        <button type="submit">Register Business</button>
+
+        <!--redirect to login--->
+        <p class="redirect">
+            Already have an account? <a href="#">Login</a>
+        </p>
+        <ul>
+        <li>
+        <p class="note">By registering, you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy.</a></p>
+        </li>
+        </ul>
+    </form>
+</div>
+
+</body>
+</html>
